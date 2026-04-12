@@ -9,7 +9,7 @@ export default function Admin() {
   const [stats, setStats] = useState({ totalSeats: 100, occupiedSeats: 25, occupancyRate: "25.0", totalOrders: 10, revenue: "150.50" });
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/admin/stats')
+    fetch('https://smartstadia-225162681933.us-central1.run.app/api/admin/stats')
       .then(res => res.json())
       .then(data => setStats(data))
       .catch(() => console.log('Using default mock stats'));

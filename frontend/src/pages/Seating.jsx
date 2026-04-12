@@ -5,7 +5,7 @@ export default function Seating() {
   const [seats, setSeats] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/seats')
+    fetch('https://smartstadia-225162681933.us-central1.run.app/api/seats')
       .then(res => res.json())
       .then(data => setSeats(data))
       .catch(() => {

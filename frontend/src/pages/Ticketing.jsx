@@ -18,7 +18,7 @@ export default function Ticketing() {
           
           <div className="bg-white p-4 rounded-xl shadow-lg mb-6">
             <QRCode 
-              value={`http://localhost:5000/api/tickets/scan?id=${ticketId}`} 
+              value={`https://smartstadia-225162681933.us-central1.run.app/api/tickets/scan?id=${ticketId}`} 
               size={200}
               fgColor="#0f172a"
               level="M"

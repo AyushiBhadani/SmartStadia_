@@ -14,7 +14,7 @@ export default function Dashboard() {
   const [queues, setQueues] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/queues')
+    fetch('https://smartstadia-225162681933.us-central1.run.app/api/queues')
       .then(res => res.json())
       .then(data => setQueues(data))
       .catch(() => {

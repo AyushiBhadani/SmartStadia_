@@ -8,7 +8,7 @@ export default function Food() {
   const [orderStatus, setOrderStatus] = useState(null); // null, 'preparing', 'ready'
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/food')
+    fetch('https://smartstadia-225162681933.us-central1.run.app/api/food')
       .then(res => res.json())
       .then(data => setMenu(data))
       .catch(() => {

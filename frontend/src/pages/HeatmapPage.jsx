@@ -5,7 +5,7 @@ export default function HeatmapPage() {
   const [zones, setZones] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/heatmap')
+    fetch('https://smartstadia-225162681933.us-central1.run.app/api/heatmap')
       .then(res => res.json())
       .then(data => setZones(data))
       .catch(() => {
