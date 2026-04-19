@@ -14,6 +14,7 @@ import Emergency from './pages/Emergency';
 import Feedback from './pages/Feedback';
 import Login from './pages/Login';
 import InteractiveBackground from './components/InteractiveBackground';
+import Chatbot from './components/Chatbot';
 
 const Navigation = ({ onLogout }) => {
   const location = useLocation();
@@ -84,9 +85,7 @@ const Header = ({ user, theme, setTheme, notifications, setNotifications }) => {
   );
 };
 
-const Chatbot = () => {
-  return null;
-}
+
 
 const PageWrapper = ({ children }) => (
   <motion.div initial={{ opacity: 0, scale: 0.95, y: 10 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={{ opacity: 0, scale: 1.05, y: -10 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}>
@@ -150,6 +149,7 @@ function App() {
             <AnimatedRoutes user={user} addNotification={addNotification} />
           </div>
         </main>
+        {user.role !== 'admin' && <Chatbot user={user} />}
         {user.role === 'admin' && (
            <button onClick={handleLogout} className="fixed top-6 right-6 px-6 py-2 bg-danger text-white rounded-xl shadow-lg z-50 hover:bg-danger/80 transition">
              Exit Command Center
