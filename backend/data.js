@@ -1,6 +1,7 @@
 export const tickets = [
-  { id: 'TKT-1001', userId: 'user1', seat: 'A1', status: 'scanned', entryTime: '18:05:00' },
-  { id: 'TKT-1002', userId: 'user2', seat: 'A2', status: 'valid', entryTime: null },
+  { id: 'STADIA-101', userId: 'user101', seat: 'A1', status: 'valid', entryTime: null, zone: 'VIP North', gate: 'Gate A' },
+  { id: 'STADIA-102', userId: 'user102', seat: 'A2', status: 'valid', entryTime: null, zone: 'VIP North', gate: 'Gate A' },
+  { id: 'STADIA-103', userId: 'user103', seat: 'B1', status: 'valid', entryTime: null, zone: 'General East', gate: 'Gate C' },
 ];
 
 export const seats = [

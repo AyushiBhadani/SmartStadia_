@@ -1,22 +1,33 @@
-# SmartStadia
+# SmartStadia - Intelligent Crowd & Safety Management
 
-**SmartStadia** is a complete, production-ready web application designed to revolutionize the "Smart Stadium Experience." It improves crowd management, reduces waiting times, and enables real-time coordination for large-scale sporting venues through a visually stunning, mobile-first design.
+SmartStadia is a next-generation web application designed for live event coordination, crowd heatmap tracking, smart stadium routing, and critical safety management. 
 
-## Features
-- **Smart Ticketing:** Unique QR Codes for entry, tracking seat allocation and entry/exit logs.
-- **Live Stadium Seating System:** Interactive seating layout UI color-coded for availability (Green: Available, Yellow: Occupied, Red: Reserved).
-- **In-App Food Ordering:** Direct ordering from seats with no queues. Includes order tracking and push notifications for pickup.
-- **Smart Queue Management:** Displays estimated waiting times for gates and food counters with smart routing suggestions.
-- **Live Match Streaming:** Real-time video player simulation for fans waiting in queues.
-- **Crowd Heatmap & Navigation:** Real-time crowd density visualization with recommended paths.
-- **Admin Dashboard:** Includes analytics charts using Chart.js for revenue, active orders, and seat occupancy. 
-- **Dynamic Theming:** Dark mode with blue/purple gradients, neon highlights, glassmorphism, and framer-motion animations.
+## 🚀 Hackathon Prototype Note
+**This repository represents the Client-Side Prototype for the H2S Skill Prompt Wazr competition.** 
+To demonstrate complex real-time capabilities without relying on expensive live cloud infrastructure, this prototype employs a simulated backend architecture. 
 
-## Tech Stack
-- **Frontend:** React.js, Vite, Tailwind CSS, Framer Motion, Chart.js, Lucide-React.
-- **Backend:** Node.js, Express, Cors (uses mocked in-memory database for rapid demonstration without setup overhead).
+### Architecture & Security Context
+- **Simulated JWT & Role-Based Access (RBAC):** For demonstration purposes, admin authentication (`admin123`) and user states are managed via local browser storage (`localStorage`) and React state. In a production environment, this would be replaced by HTTP-only secure cookies and a robust OAuth 2.0 / JWT backend provider.
+- **Mock Data Engine:** Live heatmaps, incident reporting, and food ordering queues rely on seeded data structures and simulated latency to mimic high-load WebSocket behavior. 
 
-## Extra Improvements Included
-- **Animations:** Fully animated using Framer Motion (Page transitions, hovering effects).
-- **Error Handling:** Graceful fallbacks implemented in case the backend server goes down (app will inject dummy data directly into components).
-- **Responsive:** Mobile-first navigation setup and grid layouts.
+## ✨ Key Features
+- **Interactive Command Center:** Role-protected (`/admin`) dashboard with live incident tracking, stadium-wide broadcast alerts, and dynamic zone-blocking capabilities.
+- **Smart Routing & Heatmaps:** Dynamic SVG-based interactive map tracking crowd density, restroom queues, and a "Locate Child" RFID-tracking simulation.
+- **SOS Emergency System:** High-visibility emergency support interface linked to simulated physical RFID wristbands.
+- **Fluid UI/UX:** Built with React, Vite, Framer Motion, and Tailwind CSS. Features an interactive, cinematic mouse-tracking background system with high-contrast accessibility (a11y) considerations.
+
+## 🛠 Tech Stack
+- **Frontend Framework:** React 18 + Vite (for rapid HMR and optimized bundling)
+- **Styling:** Tailwind CSS + Custom CSS Variables (Glassmorphism & Neon themes)
+- **Animations:** Framer Motion
+- **Charting:** Chart.js (react-chartjs-2)
+- **Icons:** Lucide React
+
+## ♿ Accessibility (a11y)
+SmartStadia is designed with inclusivity in mind:
+- High-contrast visual design ensuring readability in both bright and dark environments.
+- Semantic HTML and ARIA labels (`aria-label`) implemented across all interactive elements and icon-only buttons for screen-reader compatibility.
+- Responsive layout scaling seamlessly from mobile devices to large command-center displays.
+
+## 🧪 Testing Pipeline
+*(Note: Automated testing suites like Vitest/Jest are slated for the CI/CD integration phase following this prototype presentation. Current validation relies on rapid manual iteration and component-level isolation.)*
